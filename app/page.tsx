@@ -41,6 +41,9 @@ export default function Home() {
             <li className="font-mono">https://*.notion.so</li>
             <li className="font-mono">notion://notion.so</li>
             <li className="font-mono">notion://www.notion.so</li>
+            <li className="font-mono">https://*.notion.com</li>
+            <li className="font-mono">notion://notion.com</li>
+            <li className="font-mono">notion://www.notion.com</li>
             <li className="font-mono">https://*.notion.site (for all public sites)</li>
 					  <li className="font-mono">https://&lt;your-published-domain&gt;.notion.site (for only your public sites)</li>
           </ul>
